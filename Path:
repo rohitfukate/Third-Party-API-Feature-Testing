@@ -1,0 +1,14 @@
+Path:
+
+UI Button: “Convert Price to USD”
+Backend Route: /api/convert-price
+
+Expected Output:
+
+Takes item price in INR
+
+Calls 3rd-party API
+
+Returns price in USD
+
+UI displays converted value
